@@ -1,0 +1,30 @@
+program chatbot
+author ChatGPT
+version 1.0 
+date 2024-06-15
+description A simple chatbot program that responds to user input.
+language Python
+dependencies None   
+code
+# Simple Chatbot Program
+def chatbot_response(user_input):
+    responses = {
+        "hello": "Hello! How can I help you today?",
+        "how are you?": "I'm just a program, but thanks for asking!",
+        "what is your name?": "I am a simple chatbot created to assist you.",
+        "bye": "Goodbye! Have a great day!"
+    }
+    
+    return responses.get(user_input.lower(), "I'm sorry, I don't understand that.")
+def main():
+    print("Welcome to the Chatbot! Type 'bye' to exit.")
+    while True:
+        user_input = input("You: ")
+        if user_input.lower() == "bye":
+            print("Chatbot: Goodbye! Have a great day!")
+            break
+        response = chatbot_response(user_input)
+        print("Chatbot:", response)
+if __name__ == "__main__":
+    main()
+    
